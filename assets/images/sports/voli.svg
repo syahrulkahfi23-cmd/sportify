@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="hall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="taraflexOut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="taraflexIn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#hall)"/>
+  <!-- Ceiling Lights -->
+  <rect x="130" y="35" width="130" height="12" rx="6" fill="#fef3c7"/>
+  <rect x="335" y="35" width="130" height="12" rx="6" fill="#fef3c7"/>
+  <rect x="540" y="35" width="130" height="12" rx="6" fill="#fef3c7"/>
+  <!-- Bleachers -->
+  <rect x="70" y="135" width="660" height="45" fill="#1e293b"/>
+  <line x1="70" y1="150" x2="730" y2="150" stroke="#475569" stroke-width="2"/>
+  <line x1="70" y1="165" x2="730" y2="165" stroke="#475569" stroke-width="2"/>
+  <!-- Outer Blue Floor -->
+  <polygon points="60,180 740,180 800,500 0,500" fill="url(#taraflexOut)"/>
+  <!-- Inner Orange Volleyball Court -->
+  <polygon points="145,215 655,215 745,470 55,470" fill="url(#taraflexIn)" stroke="#ffffff" stroke-width="4.5"/>
+  <!-- Attack Lines (3m lines) -->
+  <line x1="315" y1="215" x2="290" y2="470" stroke="#ffffff" stroke-width="3.5"/>
+  <line x1="485" y1="215" x2="510" y2="470" stroke="#ffffff" stroke-width="3.5"/>
+  <!-- Center Line -->
+  <line x1="400" y1="215" x2="400" y2="470" stroke="#ffffff" stroke-width="3.5"/>
+  <!-- Net Poles -->
+  <rect x="396" y="135" width="8" height="110" fill="#e2e8f0"/>
+  <rect x="396" y="355" width="8" height="125" fill="#cbd5e1"/>
+  <!-- Volleyball Net Perspective -->
+  <polygon points="400,145 400,205 400,405 400,340" fill="none"/>
+  <path d="M 380 155 L 420 175 L 420 235 L 380 215 Z" fill="none"/>
+  <polygon points="392,148 408,148 412,380 388,380" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-width="3"/>
+  <!-- Net Top White Tape & Red/White Antennae -->
+  <line x1="392" y1="148" x2="408" y2="148" stroke="#ffffff" stroke-width="6"/>
+  <line x1="391" y1="120" x2="391" y2="152" stroke="#ef4444" stroke-width="3.5"/>
+  <line x1="409" y1="120" x2="409" y2="152" stroke="#ef4444" stroke-width="3.5"/>
+  <!-- Net Mesh Lines -->
+  <g stroke="#ffffff" stroke-width="1.2" opacity="0.65">
+    <line x1="391" y1="175" x2="409" y2="175"/>
+    <line x1="391" y1="205" x2="409" y2="205"/>
+    <line x1="390" y1="235" x2="410" y2="235"/>
+    <line x1="390" y1="265" x2="410" y2="265"/>
+    <line x1="389" y1="295" x2="411" y2="295"/>
+    <line x1="389" y1="325" x2="411" y2="325"/>
+    <line x1="388" y1="355" x2="412" y2="355"/>
+  </g>
+  <!-- Volleyball in Mid-air -->
+  <circle cx="320" cy="175" r="22" fill="#facc15" stroke="#1e293b" stroke-width="2.5"/>
+  <path d="M 302 165 Q 320 180 338 165" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <path d="M 305 188 Q 320 172 335 188" fill="none" stroke="#2563eb" stroke-width="4"/>
+</svg>

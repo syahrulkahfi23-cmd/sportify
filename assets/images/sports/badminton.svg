@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="wallBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+    <linearGradient id="bwfMat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="surround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+  </defs>
+  <!-- Hall Background -->
+  <rect width="800" height="500" fill="url(#wallBg)"/>
+  <rect x="0" y="0" width="800" height="165" fill="#0f172a"/>
+  <!-- Overhead Hall Lights -->
+  <rect x="110" y="36" width="140" height="14" rx="5" fill="#ecfdf5"/>
+  <rect x="330" y="36" width="140" height="14" rx="5" fill="#ecfdf5"/>
+  <rect x="550" y="36" width="140" height="14" rx="5" fill="#ecfdf5"/>
+  <!-- Surrounding Floor -->
+  <polygon points="40,165 760,165 800,500 0,500" fill="url(#surround)"/>
+  <!-- BWF Green Badminton Court Mat -->
+  <polygon points="135,195 665,195 755,475 45,475" fill="url(#bwfMat)" stroke="#ffffff" stroke-width="4.5"/>
+  <!-- Doubles Sidelines & Baselines -->
+  <line x1="168" y1="195" x2="90" y2="475" stroke="#ffffff" stroke-width="3"/>
+  <line x1="632" y1="195" x2="710" y2="475" stroke="#ffffff" stroke-width="3"/>
+  <line x1="120" y1="220" x2="680" y2="220" stroke="#ffffff" stroke-width="3"/>
+  <line x1="63" y1="440" x2="737" y2="440" stroke="#ffffff" stroke-width="3"/>
+  <!-- Short Service Lines -->
+  <line x1="100" y1="295" x2="700" y2="295" stroke="#ffffff" stroke-width="3"/>
+  <line x1="78" y1="365" x2="722" y2="365" stroke="#ffffff" stroke-width="3"/>
+  <!-- Center Line -->
+  <line x1="400" y1="195" x2="400" y2="295" stroke="#ffffff" stroke-width="3"/>
+  <line x1="400" y1="365" x2="400" y2="475" stroke="#ffffff" stroke-width="3"/>
+  <!-- Badminton Net Across Center -->
+  <rect x="108" y="248" width="5" height="86" fill="#0f172a"/>
+  <rect x="687" y="248" width="5" height="86" fill="#0f172a"/>
+  <rect x="113" y="250" width="574" height="44" fill="#0f172a" fill-opacity="0.35" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="113" y1="250" x2="687" y2="250" stroke="#ffffff" stroke-width="5"/>
+  <!-- Net Grid Lines -->
+  <g stroke="#ffffff" stroke-width="1" opacity="0.45">
+    <line x1="113" y1="264" x2="687" y2="264"/>
+    <line x1="113" y1="278" x2="687" y2="278"/>
+    <line x1="180" y1="250" x2="180" y2="294"/>
+    <line x1="250" y1="250" x2="250" y2="294"/>
+    <line x1="320" y1="250" x2="320" y2="294"/>
+    <line x1="400" y1="250" x2="400" y2="294"/>
+    <line x1="480" y1="250" x2="480" y2="294"/>
+    <line x1="550" y1="250" x2="550" y2="294"/>
+    <line x1="620" y1="250" x2="620" y2="294"/>
+  </g>
+  <!-- Shuttlecock -->
+  <g transform="translate(465,190) rotate(-25)">
+    <polygon points="0,0 -12,-24 12,-24" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <circle cx="0" cy="4" r="6" fill="#ef4444"/>
+  </g>
+</svg>

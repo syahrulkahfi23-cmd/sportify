@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="court" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="apron" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+    <radialGradient id="lightGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#bae6fd" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Arena Ceiling & Walls -->
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <polygon points="0,0 800,0 720,175 80,175" fill="#0b1120"/>
+  <!-- Ceiling Trusses -->
+  <line x1="0" y1="55" x2="800" y2="55" stroke="#334155" stroke-width="4"/>
+  <line x1="60" y1="115" x2="740" y2="115" stroke="#334155" stroke-width="3"/>
+  <!-- Overhead LED Lights -->
+  <g>
+    <rect x="145" y="42" width="110" height="14" rx="4" fill="#e0f2fe"/>
+    <ellipse cx="200" cy="60" rx="110" ry="45" fill="url(#lightGlow)"/>
+    <rect x="345" y="42" width="110" height="14" rx="4" fill="#e0f2fe"/>
+    <ellipse cx="400" cy="60" rx="110" ry="45" fill="url(#lightGlow)"/>
+    <rect x="545" y="42" width="110" height="14" rx="4" fill="#e0f2fe"/>
+    <ellipse cx="600" cy="60" rx="110" ry="45" fill="url(#lightGlow)"/>
+  </g>
+  <!-- Arena Side Banners -->
+  <rect x="80" y="138" width="640" height="38" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="110" y="146" width="120" height="22" rx="4" fill="#0284c7"/>
+  <rect x="250" y="146" width="140" height="22" rx="4" fill="#16a34a"/>
+  <rect x="410" y="146" width="140" height="22" rx="4" fill="#ea580c"/>
+  <rect x="570" y="146" width="120" height="22" rx="4" fill="#0284c7"/>
+  <!-- Court Apron -->
+  <polygon points="80,175 720,175 800,500 0,500" fill="url(#apron)"/>
+  <!-- Main Futsal Vinyl Court -->
+  <polygon points="120,195 680,195 765,475 35,475" fill="url(#court)" stroke="#ffffff" stroke-width="4"/>
+  <!-- Court Markings -->
+  <line x1="400" y1="195" x2="400" y2="475" stroke="#ffffff" stroke-width="3.5"/>
+  <ellipse cx="400" cy="335" rx="68" ry="42" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <circle cx="400" cy="335" r="6" fill="#ffffff"/>
+  <!-- Left Penalty Arc -->
+  <path d="M 102 250 Q 205 260 205 335 Q 205 410 74 420" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <circle cx="148" cy="335" r="4.5" fill="#ffffff"/>
+  <!-- Right Penalty Arc -->
+  <path d="M 698 250 Q 595 260 595 335 Q 595 410 726 420" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <circle cx="652" cy="335" r="4.5" fill="#ffffff"/>
+  <!-- Left Goal -->
+  <g stroke="#f8fafc" stroke-width="4" fill="none">
+    <polygon points="62,285 95,275 95,380 62,395" fill="#ffffff" fill-opacity="0.12"/>
+    <polyline points="95,275 56,286 56,396 95,380"/>
+  </g>
+  <!-- Right Goal -->
+  <g stroke="#f8fafc" stroke-width="4" fill="none">
+    <polygon points="738,285 705,275 705,380 738,395" fill="#ffffff" fill-opacity="0.12"/>
+    <polyline points="705,275 744,286 744,396 705,380"/>
+  </g>
+  <!-- Futsal Ball -->
+  <circle cx="400" cy="335" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="400,327 407,332 404,340 396,340 393,332" fill="#0f172a"/>
+  <!-- Subtle Shine -->
+  <polygon points="160,195 330,195 260,475 70,475" fill="#ffffff" fill-opacity="0.06"/>
+</svg>
